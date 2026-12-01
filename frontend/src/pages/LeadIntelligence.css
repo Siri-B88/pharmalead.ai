@@ -1,0 +1,136 @@
+.intelligence-panel {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #94a3b855;
+  border-radius: 16px;
+}
+
+.intelligence-panel h2 {
+  margin: 0 0 8px;
+}
+
+.intel-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.intel-stat {
+  padding: 20px;
+  border: 1px solid #94a3b855;
+  border-radius: 12px;
+}
+
+.intel-stat span {
+  display: block;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.intel-stat strong {
+  display: block;
+  font-size: 30px;
+  margin-top: 8px;
+  color: #0d9488;
+}
+
+.intel-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.intel-actions button {
+  background: #0f766e;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 9px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.intel-actions button:hover {
+  background: #115e59;
+}
+
+.intel-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.intel-table-wrapper {
+  overflow-x: auto;
+}
+
+.intel-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.intel-table th,
+.intel-table td {
+  padding: 14px;
+  border-bottom: 1px solid #94a3b844;
+}
+
+.intel-table th {
+  font-size: 13px;
+}
+
+.intel-priority {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.intel-priority.high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.intel-priority.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.intel-priority.low {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.intel-priority.pending {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.intel-success {
+  color: #16a34a;
+}
+
+.intel-error {
+  color: #dc2626;
+}
+
+.intel-details {
+  border: 1px solid #94a3b855;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.intel-details pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 20px;
+  border-radius: 8px;
+  max-height: 450px;
+  overflow: auto;
+  font-size: 13px;
+}

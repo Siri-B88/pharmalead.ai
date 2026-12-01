@@ -1,0 +1,100 @@
+.assignment-controls {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.assignment-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.assignment-buttons button {
+  background: #0f766e;
+  color: white;
+  border: none;
+  padding: 9px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.assignment-buttons button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.assignment-panel {
+  min-width: 240px;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  margin-top: 12px;
+  padding: 16px;
+}
+
+.assignment-panel h4 {
+  margin: 0 0 12px;
+}
+
+.assignment-panel label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 12px 0 6px;
+}
+
+.assignment-panel select,
+.assignment-panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px;
+  font: inherit;
+}
+
+.assignment-panel textarea {
+  min-height: 90px;
+  margin-bottom: 12px;
+  resize: vertical;
+}
+
+.assignment-summary {
+  padding: 10px;
+  background: #f0fdfa;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.assignment-summary p {
+  margin: 5px 0;
+}
+
+.assignment-history-item {
+  border-left: 3px solid #0d9488;
+  background: #f8fafc;
+  border-radius: 5px;
+  padding: 12px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.assignment-history-item p {
+  margin: 7px 0;
+}
+
+.assignment-history-item small {
+  color: #64748b;
+}
+
+.assignment-success {
+  color: #16a34a;
+  font-size: 13px;
+}
+
+.assignment-error {
+  color: #dc2626;
+  font-size: 13px;
+}

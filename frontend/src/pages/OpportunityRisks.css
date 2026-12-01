@@ -1,0 +1,141 @@
+.risk-workspace {
+  margin-top: 28px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #0f172a;
+  border-radius: 16px;
+}
+
+.risk-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.risk-heading h2,
+.risk-heading h3 {
+  margin: 6px 0;
+}
+
+.risk-heading p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.risk-heading button {
+  border: none;
+  border-radius: 8px;
+  background: #0f766e;
+  color: white;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.risk-heading button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.risk-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(140px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.risk-metric {
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
+
+.risk-metric h2 {
+  margin: 10px 0 0;
+}
+
+.risk-card {
+  padding: 18px;
+  margin: 16px 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.risk-track {
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.risk-fill {
+  height: 100%;
+  border-radius: 8px;
+}
+
+.risk-text {
+  font-size: 22px;
+}
+
+.risk-metric.critical,
+.risk-text.critical {
+  color: #dc2626;
+}
+
+.risk-metric.high,
+.risk-text.high {
+  color: #ea580c;
+}
+
+.risk-metric.medium,
+.risk-text.medium {
+  color: #d97706;
+}
+
+.risk-metric.low,
+.risk-text.low {
+  color: #16a34a;
+}
+
+.risk-fill.critical {
+  background: #dc2626;
+}
+
+.risk-fill.high {
+  background: #ea580c;
+}
+
+.risk-fill.medium {
+  background: #d97706;
+}
+
+.risk-fill.low {
+  background: #16a34a;
+}
+
+.risk-card details {
+  padding: 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.risk-card summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.risk-card li {
+  margin: 8px 0;
+}
+
+.risk-error {
+  padding: 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border-radius: 8px;
+}
